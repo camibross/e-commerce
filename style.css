@@ -1,0 +1,51 @@
+* { margin: 0;}
+
+.contenedor_general{ 
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+nav{
+    text-align: center;
+}
+
+.contenedor-central{
+    display: flex;
+}
+
+.contenedor-central>aside{
+    flex-basis: 30rem;
+}
+
+
+
+.group_cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr)
+}
+
+
+
+.card_1{
+    flex: 50%;
+    margin: 10px;
+    border:5px solid grey;
+   display: flex;
+   flex-direction: column; 
+   align-items: center;
+   justify-content: center;
+   
+}
+
+.texto_card{
+    text-align: center;
+}
+
+.button{
+    padding: 10px;
+}
+
+footer{
+    text-align: center;
+}
